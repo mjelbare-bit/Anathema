@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Anathema - Debug",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build-anathema",
+            "program": "${env:GODOT4}",
+            "args": [
+                "res://setup_test.tscn"
+            ],
+            "cwd": "${workspaceFolder}",
+            "stopAtEntry": false
+        }
+    ]
+}
