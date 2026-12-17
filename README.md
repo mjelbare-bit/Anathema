@@ -5,7 +5,7 @@ An original 2D fantasy MMORPG developed with Godot and C#.
 
 ## Development Status
 
-Phase 0 — Development Environment Setup
+Phase 0 — Development Environment Setup Complete
 
 ## Technology Stack
 
@@ -41,7 +41,7 @@ Restart VS Code after creating or modifying this variable.
 ## Getting Started
 
 1. Clone the repository.
-2. Open the `Anathema.Client` directory in VS Code.
+2. Open the `Anathema` directory in VS Code.
 3. Trust the workspace if prompted.
 4. Import `project.godot` into the Godot Project Manager.
 5. Configure Godot to use VS Code as its external .NET editor.
@@ -53,7 +53,7 @@ Restart VS Code after creating or modifying this variable.
 - Shift+F5: Stop debugging.
 
 VS Code build and launch configurations are located in
-`Anathema.Client/.vscode/`.
+`.vscode/`.
 
 ## Development Verification
 
