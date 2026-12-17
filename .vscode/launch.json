@@ -10,7 +10,7 @@
             "args": [
                 "res://setup_test.tscn"
             ],
-            "cwd": "${workspaceFolder}",
+            "cwd": "${workspaceFolder}/Anathema.Client",
             "stopAtEntry": false
         }
     ]

@@ -10,7 +10,7 @@
                 "Anathema.Client.csproj"
             ],
             "options": {
-                "cwd": "${workspaceFolder}"
+                "cwd": "${workspaceFolder}/Anathema.Client"
             },
             "problemMatcher": "$msCompile",
             "group": {
