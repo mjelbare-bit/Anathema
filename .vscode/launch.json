@@ -8,7 +8,7 @@
             "preLaunchTask": "build-anathema",
             "program": "${env:GODOT4}",
             "args": [
-                "res://setup_test.tscn"
+                "res://scenes/prototype_world.tscn"
             ],
             "cwd": "${workspaceFolder}/Anathema.Client",
             "stopAtEntry": false
